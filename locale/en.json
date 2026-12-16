@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SimpleRewind",
+    "description": "Rewind a user message: workspace files return to their state before that message, and the conversation forks back to just before it. File records come from the Harness turn-level change log, with no whole-workspace scan.",
+    "detail": "docs/DETAIL.md"
+  }
+}

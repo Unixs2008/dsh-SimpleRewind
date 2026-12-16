@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SimpleRewind 撤回",
+    "description": "撤回一条用户消息：工作区文件回到该消息发出之前的状态，会话 fork 回该消息之前。文件记录来自 DSH 自带的轮级改动记录，不做整库扫描。",
+    "detail": "docs/DETAIL.md"
+  }
+}

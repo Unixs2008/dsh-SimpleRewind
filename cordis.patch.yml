@@ -1,0 +1,17 @@
+# dsh-simplerewind bundle patch
+#
+# 安装后由 DSH 的 bundle 协调把本包加进 profile 的 dsh.profile.bundles，
+# 启动时合并下面这条 insert。用户在自己的 cordis.patch.yml 里按 id: simplerewind
+# 重述整行并改写 config 即可覆盖（patch 按行替换 config，不做深度合并），
+# 也可以直接在「设置 → 插件」卡片里改。
+- insert:
+    - id: simplerewind
+      name: 'dsh-simplerewind'
+      config:
+        enabled: true            # 关掉即完全不记录、不显示撤回入口
+        retentionDays: 7         # 改动日志保留天数
+        retentionTurns: 20       # 改动日志保留的最大轮数（先到先触发）
+        maxFileBytes: 8388608    # 单文件纳入记录的上限字节数，更大的文件不可撤回
+        maxWorkspaceBytes: 268435456  # 单工作区内容库上限，超过按最旧轮次淘汰
+        preImage: true           # 文件工具写入/编辑/删除前抓前置镜像（二进制也能撤回）
+        archiveOriginal: false   # 撤回后是否归档会话历史里的原会话
