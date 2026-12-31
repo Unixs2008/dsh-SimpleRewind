@@ -13,14 +13,15 @@
 |---|---|---|
 | `0.2.2-rc.5` | ✅ 实机验证（文件与对话撤回均正常） | 影子接管消息行（`conversation.chat.node` / `key=user`），自绘「复制 + ↶」 |
 | `0.3.0`（`0.3.0-rc.x` 线） | ✅ 实机验证（文件与对话撤回均正常） | 注册 `conversation.chat.user-actions` 列表槽，宿主把它排在复制按钮旁 |
-| 其它 | 未验证 | `engines.dsh` 范围为 `>=0.2.2-rc.5 <0.4.0-0` |
+| `0.4.0-rc.2` | 🟡 接口核对通过，待实机验证 | 同 0.3.x（`conversation.chat.user-actions` + `key=steering` 影子） |
+| 其它 | 未验证 | `engines.dsh` 范围为 `>=0.2.2-rc.5 <0.5.0-0` |
 
 升级 DSH 时不需要改配置：客户端用 `ctx.slots.spec('conversation.chat.user-actions')` 探测槽是否存在，自动选择对应注册方式；
 会话事件读取顺序为 `readEvents()`（0.3.x）→ `session.events`（0.2.x）→ `snapshotEvents()` → `sessionQuery.readSession()`。
 
 ## 安装
 
-需要 Node.js 24+ 和 DSH 0.2.2-rc.5 及以上（`engines.dsh` 约束）。
+需要 Node.js 24+ 和 DSH `>=0.2.2-rc.5 <0.5.0-0`（`engines.dsh` 约束）。
 
 ```bash
 # 从 npm（发布后）

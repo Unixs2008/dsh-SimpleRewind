@@ -125,7 +125,7 @@ dsh plugin --profile desktop remove dsh-simplerewind
 | 全部文件都是冲突、且原因是 `reverse-failed` / `no-content` | 前置镜像没抓到，且 DSH 的 diff 反演失败 | 把 `~/.dsh/dsh-SimpleRewind` 下对应 `journal.jsonl` 和 DSH Host 日志一起提 issue |
 | 面板报 `Agent 正在运行` | 该会话仍有 agent 在跑 | 先停止再撤回 |
 | 撤回成功但没打开新会话 | fork 或 `uiWorkspace.openSession` 失败 | 文件已恢复，面板会提示 fork 失败原因，可手动在会话列表里打开新会话 |
-| 升级 DSH 后插件无法启用 | `engines.dsh` 范围不满足 | 当前范围 `>=0.2.2-rc.5 <0.4.0-0`；超出范围需等插件适配 |
+| 升级 DSH 后插件无法启用 | `engines.dsh` 范围不满足 | 当前范围 `>=0.2.2-rc.5 <0.5.0-0`；超出范围需等插件适配 |
 
 > 说明：早期开发版曾出现过「前置镜像全部为空」的问题（已修复并有多轮实机验证：
 > 0.2.2-rc.5 与 0.3.0 上文件与对话撤回均正常）。如仍遇到 `reverse-failed` / `no-content`，

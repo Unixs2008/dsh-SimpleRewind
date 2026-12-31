@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [SemVer](https://semver.org/).
 
+## [0.1.1] - 2026-12-31
+
+### Changed
+
+- `engines.dsh` widened from `>=0.2.2-rc.5 <0.4.0-0` to `>=0.2.2-rc.5 <0.5.0-0`, so DSH `0.4.0-rc.2` loads the bundle again.
+- Checked the DSH `0.4.0-rc.2` upgrade guides (from the last verified `0.3.0-rc.2` line) and the live Host/Client APIs the plugin uses; no surface change was found that requires a code change. `0.4.0-rc.2` rewind still needs a real-install retest.
+
 ## [0.1.0] - 2026-12-16
 
 ### Added
@@ -18,3 +25,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Chinese and English READMEs, user guide, configuration reference, architecture and API docs.
 
 [0.1.0]: https://github.com/Unixs2008/dsh-SimpleRewind/releases/tag/v0.1.0
+[0.1.1]: https://github.com/Unixs2008/dsh-SimpleRewind/releases/tag/v0.1.1

@@ -12,13 +12,14 @@ No shadow git and no whole-workspace scanning. SimpleRewind reuses DSH's own per
 |---|---|---|
 | `0.2.2-rc.5` | ✅ Verified on a real install (files + conversation rewind) | Shadow renderer on `conversation.chat.node` / `key=user`, own "copy + ↶" row |
 | `0.3.0` (`0.3.0-rc.x` line) | ✅ Verified on a real install (files + conversation rewind) | `conversation.chat.user-actions` list slot; the host renders it next to the copy button |
-| Others | Untested | `engines.dsh` range is `>=0.2.2-rc.5 <0.4.0-0` |
+| `0.4.0-rc.2` | 🟡 Surfaces checked, real-install test pending | Same as 0.3.x (`conversation.chat.user-actions` + `key=steering` shadow) |
+| Others | Untested | `engines.dsh` range is `>=0.2.2-rc.5 <0.5.0-0` |
 
 No config change is needed when upgrading DSH: the client detects the slot with `ctx.slots.spec('conversation.chat.user-actions')` and picks the matching registration; session events are read as `readEvents()` (0.3.x) → `session.events` (0.2.x) → `snapshotEvents()` → `sessionQuery.readSession()`.
 
 ## Install
 
-Requires Node.js 24+ and DSH 0.2.2-rc.5 or later.
+Requires Node.js 24+ and DSH `>=0.2.2-rc.5 <0.5.0-0`.
 
 ```bash
 # From npm (after publication)
