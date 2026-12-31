@@ -17,6 +17,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24.x
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Show tool versions and OIDC availability
+        run: |
+          node --version
+          npm --version
+          [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ] && echo "OIDC request URL: set" || echo "OIDC request URL: MISSING"
+          [ -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN" ] && echo "OIDC request token: set" || echo "OIDC request token: MISSING"
       - name: Run offline tests
         run: |
           node test/logic.test.mjs
@@ -25,4 +33,4 @@ jobs:
       # Trusted Publishing (OIDC): 不需要 NODE_AUTH_TOKEN / NPM_TOKEN。
       # 需在 npmjs.com 的 dsh-simplerewind 包设置里把本仓库的 publish.yml 配为 Trusted Publisher。
       - name: Publish
-        run: npm publish --access public --provenance --registry=https://registry.npmjs.org
+        run: npm publish --access public --provenance --registry=https://registry.npmjs.org --loglevel verbose
