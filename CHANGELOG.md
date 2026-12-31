@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Changed
 
 - `engines.dsh` widened from `>=0.2.2-rc.5 <0.4.0-0` to `>=0.2.2-rc.5 <0.5.0-0`, so DSH `0.4.0-rc.2` loads the bundle again.
-- Checked the DSH `0.4.0-rc.2` upgrade guides (from the last verified `0.3.0-rc.2` line) and the live Host/Client APIs the plugin uses; no surface change was found that requires a code change. `0.4.0-rc.2` rewind still needs a real-install retest.
+- Checked the DSH `0.4.0-rc.2` upgrade guides (from the last verified `0.3.0-rc.2` line) and the live Host/Client APIs the plugin uses; no surface change was found that requires a code change. Verified on a real `0.4.0-rc.2` install: files and conversation rewind both work.
 
 ## [0.1.0] - 2026-12-16
 

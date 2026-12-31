@@ -128,7 +128,7 @@ dsh plugin --profile desktop remove dsh-simplerewind
 | 升级 DSH 后插件无法启用 | `engines.dsh` 范围不满足 | 当前范围 `>=0.2.2-rc.5 <0.5.0-0`；超出范围需等插件适配 |
 
 > 说明：早期开发版曾出现过「前置镜像全部为空」的问题（已修复并有多轮实机验证：
-> 0.2.2-rc.5 与 0.3.0 上文件与对话撤回均正常）。如仍遇到 `reverse-failed` / `no-content`，
+> 0.2.2-rc.5、0.3.0 与 0.4.0-rc.2 上文件与对话撤回均正常）。如仍遇到 `reverse-failed` / `no-content`，
 > 请附上环境信息提交 issue。
 
 ## 9. 隐私
